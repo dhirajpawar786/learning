@@ -9,3 +9,17 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+
+# Python virtual environments
+**/venv/
+**/.venv/
+
+# Environment files
+**/.env
+
+# Python cache
+*.pyc# Python virtual environments
+
+# Python cache
+*.pyc
